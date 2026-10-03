@@ -23,11 +23,11 @@ const questions = [
   },
   {
     question: 'What happens if the broker cancels or the apartment is rented?',
-    answer: <>For an individual tour, a refund is available if the broker cancels or the apartment is rented out before the tour, with proof required. Package tours are non-refundable; in those same circumstances, your tour credit is restored with proof. See our <Link href="/terms">full cancellation and refund terms</Link>.</>,
+    answer: <>For an individual tour, a refund may be available if the broker or real estate agent cancels, or if the apartment is rented or sold before the tour. Proof is required, and each request is reviewed on a case-by-case basis at our sole discretion. Package tours are non-refundable; in those circumstances, credit restoration is also reviewed case by case. See our <Link href="/terms">full cancellation and refund terms</Link>.</>,
   },
   {
     question: 'Are you a broker or a property inspector?',
-    answer: <>We provide apartment touring and documentation. We don’t broker apartments, negotiate leases, provide legal advice, or perform professional property inspections. We share what we can observe; rental decisions and lease agreements remain between you and the landlord or broker.</>,
+    answer: <>No. We provide apartment touring and documentation. We don’t broker apartments, negotiate leases, provide legal advice, or perform professional property inspections. We share what we can observe; rental decisions and lease agreements remain between you and the landlord or broker.</>,
   },
 ];
 

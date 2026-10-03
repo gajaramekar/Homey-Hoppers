@@ -18,7 +18,7 @@ export default function Book() {
           <Icon kind="notes"/>
           <span>Submitting an inquiry does not guarantee a booking. Your tour is only confirmed once we confirm availability.</span>
         </p>
-        <p className="availability-note"><span><strong>Refund policy:</strong> For individual tours, refunds are only issued if the broker cancels the tour or the apartment is rented out before the tour. Proof of the cancellation or rental is required. Package tours are non-refundable. In these cases, with proof, the tour credit is restored instead so you can still book all three tours in your package.</span></p>
+        <p className="availability-note"><span><strong>Refund policy:</strong> Individual-tour refunds are available only if the broker or real estate agent cancels, or if the apartment is rented or sold before the tour. Proof is required, and each request is reviewed on a case-by-case basis at our sole discretion. Package tours are non-refundable; in those circumstances, the tour credit may be restored with proof after case-by-case review.</span></p>
         <p className="booking-policy-links">Before requesting a tour, please review our <Link href="/terms">Terms &amp; Conditions</Link> and <Link href="/privacy">Privacy Policy</Link>.</p>
         <div className="booking-form-frame">
           <iframe
