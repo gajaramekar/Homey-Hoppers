@@ -20,21 +20,22 @@ export default function Pricing() {
           <Link href="/book" className="button">Book a Tour <Arrow diagonal/></Link>
         </section>
         <section className="pricing-card">
-          <h2>Short notice</h2>
+          <h2>Express</h2>
           <p className="pricing-amount">$49 <span>/ tour</span></p>
           <p>For tours booked less than 24 hours in advance.</p>
           <Link href="/book" className="button">Book a Tour <Arrow diagonal/></Link>
         </section>
         <section className="pricing-card pricing-package">
+          <span className="pricing-savings">Save 15%</span>
           <h2>Three-tour package</h2>
           <p className="pricing-amount">$99 <span>/ 3 tours</span></p>
-          <p>Save 15% when you pay for 3 tours up front. Use them as you find apartments — no need to schedule all three at once. Plus, express fees are waived!</p>
+          <p>Pay for 3 tours up front and use them as you find apartments — no need to schedule all three at once. Plus, express fees are waived!</p>
           <p>Interested? Email us at <a className="pricing-email" href="mailto:homeyhoppers23@gmail.com">homeyhoppers23@gmail.com</a>.</p>
           <a href="mailto:homeyhoppers23@gmail.com?subject=Three-tour%20package%20inquiry" className="button">Get the package <Arrow diagonal/></a>
         </section>
       </div>
       <p className="pricing-disclaimer">All tours are subject to availability. Submitting an inquiry does not guarantee a booking; your tour is only confirmed once we confirm availability.</p>
-      <p className="pricing-disclaimer"><strong>Refund policy:</strong> For individual tours, refunds are only issued if the broker cancels the tour or the apartment is rented out before the tour. Proof of the cancellation or rental is required. Package tours are non-refundable. In these cases, with proof, the tour credit is restored instead so you can still book all three tours in your package.</p>
+      <p className="pricing-disclaimer"><strong>Refund policy:</strong> Individual-tour refunds are available only if the broker or real estate agent cancels, or if the apartment is rented or sold before the tour. Proof is required, and each request is reviewed on a case-by-case basis at our sole discretion. Package tours are non-refundable; in those circumstances, the tour credit may be restored with proof after case-by-case review.</p>
     </main>
   );
 }
