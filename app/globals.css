@@ -140,8 +140,21 @@ footer { border-top:1px solid var(--line); padding:30px 0 24px; }.footer-top { d
 .pricing-savings { position:absolute; top:18px; right:18px; padding:9px 12px; background:var(--peach); color:var(--ink); border-radius:999px; font-size:13px; font-weight:800; letter-spacing:.3px; text-transform:uppercase; box-shadow:0 4px 0 rgb(41 59 50 / 18%); }
 .pricing-email { text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
 .pricing-disclaimer { max-width:700px; margin:28px auto 0; text-align:center; font-size:12px; line-height:1.8; }
+.pricing-holiday { --holly:#8e3a42; --holly-deep:#6d2b32; position:relative; }
+.pricing-holiday em { color:var(--holly); }
+.holiday-garland { display:flex; justify-content:center; gap:14px; margin:-28px auto 28px; max-width:720px; }
+.holiday-garland span { width:10px; height:10px; border-radius:50%; background:var(--holly); box-shadow:0 8px 0 var(--pine); }
+.holiday-garland span:nth-child(3n) { background:var(--peach); }
+.holiday-garland span:nth-child(3n+2) { background:var(--pine); }
+.holiday-sprig { color:var(--holly); flex-shrink:0; }
+.pricing-holiday .pricing-card { border-color:rgb(142 58 66 / 28%); background:linear-gradient(180deg, rgb(250 241 237 / 40%), transparent 90px); }
+.pricing-holiday .pricing-card h2 { padding-right:86px; }
+.pricing-holiday .pricing-package { background:linear-gradient(180deg, rgb(142 58 66 / 10%), var(--mist) 120px); }
+.pricing-holiday .pricing-savings { background:var(--holly); color:var(--cream); box-shadow:0 4px 0 var(--holly-deep); }
+.pricing-was { display:block; margin-bottom:2px; color:rgb(41 59 50 / 62%); font-size:22px; letter-spacing:-.5px; line-height:1; text-decoration:line-through; text-decoration-color:var(--holly, #8e3a42); text-decoration-thickness:2px; }
+.pricing-holiday .pricing-card .pricing-amount { margin:18px 0 24px; }
 @media(max-width:1000px) { .pricing-card { padding:22px; }.pricing-card h2 { font-size:21px; } }
-@media(max-width:700px) { .pricing-grid { grid-template-columns:1fr; gap:16px; margin-top:30px; }.site-header nav { gap:18px; flex-wrap:wrap; }.pricing-card { padding:26px; } }
+@media(max-width:700px) { .pricing-grid { grid-template-columns:1fr; gap:16px; margin-top:30px; }.site-header nav { gap:18px; flex-wrap:wrap; }.pricing-card { padding:26px; }.holiday-garland { gap:10px; margin-top:-12px; } }
 
 .legal-page { max-width:800px; margin:0 auto; }
 .legal-page h1 { font-size:clamp(36px,5vw,60px); letter-spacing:-1.5px; }
