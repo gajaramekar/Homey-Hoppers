@@ -1,6 +1,11 @@
 // Replace each empty slot with an approved customer quote, name, and move details.
 const customerStories: { id: string; quote: string; name: string; detail: string }[] = [
-  { id: '01', quote: '', name: '', detail: '' },
+  {
+    id: '01',
+    quote: 'Applying for an apartment in New York City is hard enough, but moving from out of state makes it nearly impossible. Homey Hoppers made it SO MUCH EASIER!!',
+    name: 'Homey Hoppers Client',
+    detail: 'Helping her mom find an NYC apartment',
+  },
   { id: '02', quote: '', name: '', detail: '' },
   { id: '03', quote: '', name: '', detail: '' },
 ];
