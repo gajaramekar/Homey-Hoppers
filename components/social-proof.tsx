@@ -6,8 +6,18 @@ const customerStories: { id: string; quote: string; name: string; detail: string
     name: 'Homey Hoppers Client',
     detail: 'Helping her mom find an NYC apartment',
   },
-  { id: '02', quote: '', name: '', detail: '' },
-  { id: '03', quote: '', name: '', detail: '' },
+  {
+    id: '02',
+    quote: "They have been instrumental in my apt search as I'm moving from CA and can't tour in person - so grateful they provide this unique service",
+    name: 'Homey Hoppers Client',
+    detail: 'Coast-to-coast move',
+  },
+  {
+    id: '03',
+    quote: "They asked questions I didn't even think to ask, which gave me so much peace of mind. I'll definitely be working with them again in the future if I get the chance!",
+    name: 'Homey Hoppers Client',
+    detail: 'Short term lease apartment search',
+  },
 ];
 
 export default function SocialProof() {

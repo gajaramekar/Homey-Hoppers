@@ -1,8 +1,3 @@
-/**
- * Regular pricing page.
- * To bring this back, replace app/pricing/page.tsx with this file
- * (keep the Pricing metadata export on the route).
- */
 import Link from 'next/link';
 import { Arrow } from '@/components/icons';
 
@@ -36,6 +31,7 @@ export default function StandardPricing() {
           <a href="mailto:homeyhoppers23@gmail.com?subject=Three-tour%20package%20inquiry" className="button">Get the package <Arrow diagonal/></a>
         </section>
       </div>
+      <p className="pricing-disclaimer"><strong>Tour add-on</strong> — Get a live video call <strong>and</strong> photos and videos for an additional $10 per tour.</p>
       <p className="pricing-disclaimer">All tours are subject to availability. Submitting an inquiry does not guarantee a booking; your tour is only confirmed once we confirm availability.</p>
       <p className="pricing-disclaimer"><strong>Refund policy:</strong> Individual-tour refunds are available only if the broker or real estate agent cancels, or if the apartment is rented or sold before the tour. Proof is required, and each request is reviewed on a case-by-case basis at our sole discretion. Package tours are non-refundable; in those circumstances, the tour credit may be restored with proof after case-by-case review.</p>
     </main>
